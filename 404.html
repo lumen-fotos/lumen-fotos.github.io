@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada · Lumen</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/estilo.css">
+  <script>
+    document.documentElement.dataset.tema = localStorage.getItem('tema')
+      || (matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro')
+  </script>
+</head>
+<body>
+  <main class="largura" style="padding: 6rem 0; text-align: center">
+    <img src="/icone.svg" alt="" width="56" height="56">
+    <h1>Página não encontrada</h1>
+    <p class="chamada" style="margin-inline: auto">Este endereço não existe. A página do Lumen, com o download, está no início.</p>
+    <div class="botoes" style="justify-content: center">
+      <a class="botao principal" href="/">Ir para o Lumen</a>
+    </div>
+  </main>
+</body>
+</html>
